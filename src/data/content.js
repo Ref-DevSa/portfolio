@@ -89,7 +89,7 @@ export const projects = [
     name: 'Pulse',
     tagline: 'A live world snapshot: earthquakes and weather from public APIs.',
     kind: 'Group project',
-    image: null, // add a screenshot once it's deployed
+    image: '/projects/pulse.png',
     problem: 'Live data is scattered across many public APIs; Pulse brings earthquakes and weather into one dashboard.',
     role: 'Group project. I built and committed the data pipeline and dashboard: fetching and transforming USGS earthquake data, the Supabase schema, Open-Meteo weather and the front end.',
     highlights: ['Real-time USGS earthquake and Open-Meteo data', 'Selected snapshots stored in Supabase'],
