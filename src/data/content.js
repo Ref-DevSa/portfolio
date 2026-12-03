@@ -65,13 +65,22 @@ export const projects = [
   {
     slug: 'riverside',
     name: 'Riverside Community Hub',
-    tagline: 'A community centre site with a facilities catalogue and online donations.',
-    kind: 'Group project',
+    tagline: 'Memberships, facility bookings and donations for a community centre, in one place.',
+    kind: 'Individual project',
     image: null, // add a screenshot once it's deployed
-    problem: 'A community organisation needed one place to show its facilities and accept donations online.',
-    role: 'Group project. I built and committed the codebase: React + TypeScript setup and routing, the Supabase facilities and donations tables, every page (catalogue, details, donations, 404) and their loading and error states.',
-    highlights: ['Facilities catalogue with detail pages, loading and error states', 'Validated donation form stored in Supabase', '37 commits, from project setup to documentation'],
-    stack: ['React', 'TypeScript', 'Vite', 'React Router', 'Supabase'],
+    problem:
+      'A community centre was running memberships, room and equipment bookings and donation records on paper and WhatsApp, so double bookings, lapsed memberships and lost records were common.',
+    objectives:
+      'Give members one place to book rooms and equipment and track their membership; give staff a simple way to approve bookings, renew members and see what is happening; and keep personal data private while letting the public donate and browse programmes.',
+    role: 'Individual project: I was the sole developer. I turned the client brief into user stories, designed the Postgres schema and Row Level Security, built the Express API and React front end, wrote the database tests, tested every role end to end, and wrote the README, API reference and client handover guide.',
+    highlights: [
+      'Booking requests with staff approval; double bookings are impossible because the database itself refuses overlapping times',
+      'Three roles (member, staff, admin) enforced in both the API and Postgres Row Level Security, covered by 83 database tests',
+      'Membership expiry and renewal: expired members cannot book until staff renew them',
+      'Supabase Storage: public programme images and private member ID documents opened through 60-second signed links',
+      'Admin dashboard with a bookings chart and donation CSV export, plus light and dark themes checked for accessibility',
+    ],
+    stack: ['React 19', 'TypeScript', 'Tailwind 4', 'Express 5', 'Supabase', 'PostgreSQL', 'pgTAP'],
     live: null,
     repo: 'https://github.com/Ref-DevSa/riverside-community-hub',
   },
@@ -127,11 +136,11 @@ export const journey = [
   {
     when: 'Mid 2026',
     title: 'Backend and data',
-    text: 'Node.js and Express REST APIs, MongoDB, then Supabase with PostgreSQL. Built TaskForge, Pulse and the Riverside team project.',
+    text: 'Node.js and Express REST APIs, MongoDB, then Supabase with PostgreSQL. Built TaskForge and Pulse.',
   },
   {
     when: 'Late 2026',
     title: 'Shipping real products',
-    text: 'Diabetes Companion SA, then the Lefa capstone: test-first, secured with Row Level Security and deployed with CI.',
+    text: 'Diabetes Companion SA, then the Lefa capstone: test-first, secured with Row Level Security and deployed with CI. Then Riverside Community Hub, an individual company project with bookings, roles and Supabase Storage.',
   },
 ]

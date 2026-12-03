@@ -115,6 +115,12 @@ function Featured({ project }) {
               <dt className="font-semibold text-paper">The problem</dt>
               <dd className="text-mist">{project.problem}</dd>
             </div>
+            {project.objectives && (
+              <div>
+                <dt className="font-semibold text-paper">Objectives</dt>
+                <dd className="text-mist">{project.objectives}</dd>
+              </div>
+            )}
             <div>
               <dt className="font-semibold text-paper">My role</dt>
               <dd className="text-mist">{project.role}</dd>
@@ -154,6 +160,12 @@ function ProjectCard({ project, index }) {
             <span className="font-semibold text-paper">Problem: </span>
             {project.problem}
           </p>
+          {project.objectives && (
+            <p className="text-sm text-mist">
+              <span className="font-semibold text-paper">Objectives: </span>
+              {project.objectives}
+            </p>
+          )}
           <p className="text-sm text-mist">
             <span className="font-semibold text-paper">Role: </span>
             {project.role}
