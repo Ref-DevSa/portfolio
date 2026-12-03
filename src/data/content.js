@@ -67,7 +67,7 @@ export const projects = [
     name: 'Riverside Community Hub',
     tagline: 'Memberships, facility bookings and donations for a community centre, in one place.',
     kind: 'Individual project',
-    image: null, // add a screenshot once it's deployed
+    image: '/projects/riverside.png',
     problem:
       'A community centre was running memberships, room and equipment bookings and donation records on paper and WhatsApp, so double bookings, lapsed memberships and lost records were common.',
     objectives:
